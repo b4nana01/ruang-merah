@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ruang Merah, diari anonim untuk menulis dan saling menyimak.">
+<title>Beranda · Ruang Merah</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Ke konten utama</a>
+<header class="top"><div class="top-inner"><a class="brand" href="index.html"><span aria-hidden="true">✦</span> Ruang Merah<span class="period">.</span></a><nav aria-label="Navigasi utama"><a href="index.html" aria-current="page">Beranda</a><a href="tulis.html">Tulis</a><a href="profile.html">Profil</a></nav><button id="theme" class="icon" type="button" aria-label="Aktifkan mode gelap" aria-pressed="false">☾</button></div></header>
+<main id="main"><section class="hero" aria-labelledby="headline"><div class="hero-copy"><p class="eyebrow"><span></span> DIARI BERSAMA</p><h1 id="headline">Ada yang ingin<br><em>kau katakan?</em></h1><p>Untuk kalimat yang tertahan di tenggorokan.<br>Taruh di sini, biarkan seseorang membacanya.</p><a class="button primary" href="tulis.html">Tulis catatan <span aria-hidden="true">✎</span></a></div><div class="art" aria-hidden="true"><div class="orbit"></div><div class="envelope"></div><div class="letter"><b>Dear,</b><i></i><i></i><i></i><span>♥</span></div><div class="fold"></div><span class="spark">✦</span><span class="spark small">✧</span></div></section>
+<section class="feed" id="catatan" aria-labelledby="feed-title"><div class="feed-top"><div><p class="eyebrow">DARI RUANG INI</p><h2 id="feed-title">Catatan terbuka</h2></div><label class="sort">Urutkan <select id="sort"><option value="latest">Terbaru</option><option value="popular">Banyak disukai</option></select></label></div><div id="filters" class="filters" aria-label="Filter suasana"></div><p id="mode" class="meta" role="status"></p><div class="cards" id="feed"></div></section>
+<dialog id="thread" aria-labelledby="thread-title"><header class="dialog-head"><p class="eyebrow">PERCAKAPAN ANONIM</p><button type="button" id="close-thread" class="icon" aria-label="Tutup">×</button></header><h2 id="thread-title"></h2><p id="thread-body" class="entry-body"></p><div id="replies"></div><form id="reply-form"><label for="reply-body">Balasanmu <span id="reply-target"></span></label><textarea id="reply-body" maxlength="500" rows="3" required placeholder="Tanggapi dengan empati…"></textarea><button class="button primary" type="submit">Kirim balasan</button><p class="meta" id="reply-status" role="status"></p></form></dialog></main>
+<footer><a class="brand" href="index.html"><span aria-hidden="true">✦</span> Ruang Merah<span class="period">.</span></a><p>Diari anonim untuk menulis dan saling menyimak.</p></footer>
+<noscript><p class="notice">Aktifkan JavaScript untuk membaca dan menulis catatan.</p></noscript>
+</body>
+</html>
