@@ -20,6 +20,6 @@ node deploy/preview.mjs
 
 Buka http://localhost:4173. Dua profil browser di alamat yang sama dapat saling berinteraksi. Preview memakai SQLite dalam memori. Atur `DIARY_DB=ruang-merah.sqlite` saat menjalankan preview untuk mempertahankan data antar-restart.
 
-Folder `Syiefa_Final Project` berisi HTML semantik, CSS responsif, dan JavaScript DOM. Jika folder disajikan melalui hosting statis, website berjalan dalam mode demo. Data demo tersimpan di browser masing-masing. Build Worker menggunakan API dan database D1 untuk menyimpan catatan bersama. Catatan contoh dibuat untuk mengisi demo.
+Folder `Ana_Final Project` berisi HTML semantik, CSS responsif, dan JavaScript DOM. Jika folder disajikan melalui hosting statis, website berjalan dalam mode demo. Data demo tersimpan di browser masing-masing. Build Worker menggunakan API dan database D1 untuk menyimpan catatan bersama. Catatan contoh dibuat untuk mengisi demo.
 
-Proyek individu Study Club Web Basic · Syiefa
+Proyek individu Study Club Web Basic · Ana

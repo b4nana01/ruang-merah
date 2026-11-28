@@ -6,7 +6,7 @@ const files = {
 }
 const assets = {}
 for (const [file, type] of Object.entries(files)) {
-  assets['/' + file] = [type, await readFile(new URL('../Syiefa_Final Project/' + file, import.meta.url), 'utf8')]
+  assets['/' + file] = [type, await readFile(new URL('../Ana_Final Project/' + file, import.meta.url), 'utf8')]
 }
 const source = await readFile(new URL('worker.mjs', import.meta.url), 'utf8')
 const output = new URL('../dist/server/', import.meta.url)
