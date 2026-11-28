@@ -2,6 +2,15 @@
 
 Ruang Merah adalah diari bersama. Pengunjung bisa menerbitkan catatan dengan nama samaran, memberi suka, dan membalas catatan atau balasan orang lain.
 
+## Hosting Cloudflare
+
+Ruang Merah dibangun ulang oleh Wrangler dengan konfigurasi di `wrangler.toml`. Untuk akun Cloudflare lain, buat database D1 sendiri dan ganti `database_id` sebelum menerapkan migrasi dan melakukan deployment.
+
+```sh
+npx wrangler@4 d1 migrations apply DB --remote
+npx wrangler@4 deploy
+```
+
 ## Perancangan
 
 - **Beranda** menampilkan catatan terbuka, filter suasana, urutan terbaru atau populer, dan percakapan yang dibuka lewat dialog.

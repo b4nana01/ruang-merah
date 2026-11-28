@@ -1,0 +1,14 @@
+name = "ruang-merah"
+main = "dist/server/index.js"
+compatibility_date = "2026-11-28"
+workers_dev = true
+preview_urls = false
+
+[build]
+command = "node deploy/build.mjs"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ruang-merah"
+migrations_dir = "drizzle"
+database_id = "d4dc3b7e-7191-4a33-8017-77c117c8c8be"
